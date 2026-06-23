@@ -1,16 +1,15 @@
-## Hi there 👋
+# REDACTED Architecture & Delivery
 
-<!--
-**coffenjoyer/coffenjoyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello SearchApi Team!
 
-Here are some ideas to get you started:
+If you came here looking for a bright green contribution graph and public repositories;
+I have bad news: The last 15 years of my engineering leadership took place entirely behind closed doors of private corporate ecosystems. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What is hidden in those private repos:
+* Scaling enterprise level mobile and platform architectures for global workloads.
+* Transitioning teams into decentralized delivery models (modular release trains) to accelerate time to market.
+* Building preventive alarms and crystal-clear runbooks needed to flag technical risks early and stop critical incidents from happening in the first place.
+
+My commits are locked down, but my delivery metrics and architectural decisions are real. Let's talk about them on our call.
+
+P.S. Yes, I read the job description (masterclass tho). Octopus Tentacle.
